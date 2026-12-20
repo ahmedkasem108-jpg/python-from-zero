@@ -27,6 +27,7 @@
 ## المشاريع
 
 - [make_video.py](projects/ten-lines-video/make_video.py) — الفيديو اللي اتعمل بعشرة سطور بايثون.
+- [مشروع تحليل درجات الطلاب](lesson-36/project.py) — شغّله مع ملف [grades.csv](lesson-36/grades.csv) الموجود جنبه في نفس المجلد؛ البرنامج يقرأ الدرجات ويكتب `report.json` بعد التشغيل.
 
 ## إزاي تستخدم الكود
 
