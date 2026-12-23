@@ -25,6 +25,29 @@
 | ١٥ | المجموعات set | إزاي `set(names)` بتشيل التكرار: العدد بينزل من ٦ لـ ٤، والمجموعة ملهاش ترتيب؛ بنضيف بـ `add` ونشيل بـ `remove`، وبنستخدم `week1 & week2` للتقاطع و`week1 | week2` للاتحاد |
 | ١٦ | الصف في بايثون: ليه مش بيتغيّر بعد ما يتعمل؟ | عدم إمكانية تغيير عنصر داخل الصف، وفك قيم الطالب إلى الاسم والدرجة، واستخدام صف للإحداثيات |
 | ١٧ | اللف على البيانات في بايثون: من غير ما تكرر الكود بإيدك | اللف على القاموس بـ `items()` عشان نطبع المفتاح والقيمة، واللف على المفاتيح والقيم لوحدها، والمرور على مجموعة من غير الاعتماد على ترتيبها، وليه `students[0]` يسبب `KeyError` |
+| ١٨ | `files.py` | الملف: `files.py` |
+| ١٩ | `crash.py` و`safe.py` | الملفات: `crash.py` و`safe.py` |
+| ٢٠ | `names.py` | الملف: `names.py` |
+| ٢١ | `funcs.py` | الملف: `funcs.py` |
+| ٢٢ | `classes.py` | الملف: `classes.py` |
+| ٢٣ | `classes.py` | الملف: `classes.py` |
+| ٢٤ | `app.py` | الملفات: `app.py` و`requirements.txt` |
+| ٢٥ | `app.py` | الملف: `app.py`؛ محتاج `pip install requests` |
+| ٢٦ | `project.py` | الملف: `project.py`؛ محتاج `pip install requests` |
+| ٢٧ | `commands.txt` | أوامر التيرمينال في `commands.txt` |
+| ٢٨ | `calc.py` و`test_calc.py` | الملفات: `calc.py` و`test_calc.py`؛ محتاج `pip install pytest` |
+| ٢٩ | `dates.py` | الملف: `dates.py` |
+| ٣٠ | `files.py` | الملف: `files.py` |
+| ٣١ | `errors.py` | الملف: `errors.py` |
+| ٣٢ | `app.py` | الملفات: `app.py` و`requirements.txt` و`.gitignore` |
+| ٣٣ | `main.py` و`helpers.py` | الملفات: `main.py` و`helpers.py` و`utils/helpers.py` و`README.txt` |
+| ٣٤ | `json_csv.py` | الملف: `json_csv.py` |
+| ٣٥ | `argparse.py` | الملف: `argparse.py` |
+| ٣٦ | `project.py` | الملفات: `project.py` و`grades.csv` |
+| ٣٧ | `safe_read.py` | الملف: `safe_read.py` |
+| ٣٨ | `main.py` و`reader.py` و`stats.py` | الملفات: `main.py` و`reader.py` و`stats.py` و`grades.csv` |
+| ٣٩ | `main.py` | الملف: `main.py` |
+| ٤٠ | `sort_students.py` | الملف: `sort_students.py` |
 | ٤١ | نقرا الدرجات من ملف ونرتّبها | قراءة `grades.csv` بـ `csv.DictReader`، تحويل الدرجات لأرقام، وترتيب الطلاب من الأعلى للأقل بـ `sorted`؛ شغّل الملف من مجلده عشان يلاقي ملف البيانات |
 
 ## المشاريع
